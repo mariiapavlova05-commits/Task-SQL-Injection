@@ -24,7 +24,7 @@ SELECT department from employees where first_name='Bob' and last_name='Franco'
 
 **Результат виконання:** Запит виконано успішно, система повернула значення **`Marketing`**.
 
-![Отримання відділу співробітника Bob Franco](image_175429.png)
+![Отримання відділу співробітника Bob Franco](img01.png)
 
 ---
 
@@ -46,7 +46,7 @@ UPDATE employees set department='Sales' where first_name='Tobi' and last_name='B
 
 **Результат виконання:** Завдання виконано успішно, відділ **Tobi Barnett** оновлено на **`Sales`**.
 
-![Зміна відділу співробітника Tobi Barnett на Sales](image_175f90.png)
+![Зміна відділу співробітника Tobi Barnett на Sales](img02.png)
 
 ---
 
@@ -68,7 +68,7 @@ ALTER TABLE employees add column phone varchar(20);
 
 **Результат виконання:** Схему таблиці успішно оновлено, завдання зараховано.
 
-![Додавання стовпця phone до таблиці employees](image_176677.png)
+![Додавання стовпця phone до таблиці employees](img03.png)
 
 ---
 
@@ -90,7 +90,7 @@ GRANT all on grant_rights to unauthorized_user;
 
 **Результат виконання:** Права успішно надано, завдання виконано.
 
-![Надання прав на таблицю grant_rights користувачу unauthorized_user](image_176a4e.png)
+![Надання прав на таблицю grant_rights користувачу unauthorized_user](img04.png)
 
 ---
 
@@ -117,7 +117,7 @@ SELECT * FROM user_data WHERE first_name = 'John' and last_name = 'Smith' or '1'
 
 **Результат виконання:** Успішно отримано повний перелік записів із таблиці `user_data`.
 
-![Виконання рядкової SQL-ін'єкції для отримання всіх записів](image_17c80f.png)
+![Виконання рядкової SQL-ін'єкції для отримання всіх записів](img06.png)
 
 ---
 
@@ -142,7 +142,7 @@ SELECT * From user_data WHERE Login_Count = 1 and userid = 1 OR 1=1
 
 **Результат виконання:** Поле `User_Id` виявилося вразливим; успішно виведено всі записи користувачів разом із номерами карток (`CC_NUMBER`).
 
-![Виконання числової SQL-ін'єкції через поле User_Id](image_17cb71.png)
+![Виконання числової SQL-ін'єкції через поле User_Id](img07.png)
 
 ---
 
@@ -162,7 +162,7 @@ SELECT * From user_data WHERE Login_Count = 1 and userid = 1 OR 1=1
 
 **Результат виконання:** Конфіденційність внутрішніх даних співробітників порушено — отримано повну таблицю `employees`.
 
-![Порушення конфіденційності даних співробітників через рядкову SQL-ін'єкцію](image_17cfb2.png)
+![Порушення конфіденційності даних співробітників через рядкову SQL-ін'єкцію](img08.png)
 
 ---
 
@@ -180,7 +180,7 @@ SELECT * From user_data WHERE Login_Count = 1 and userid = 1 OR 1=1
 
 **Результат виконання:** Цілісність даних порушено — заробітна плата **John Smith** (`userid = 37648`) змінена на **`99999`**, що перевищує зарплати інших працівників.
 
-![Порушення цілісності даних шляхом зміни зарплати через SQL-ін'єкцію](image_17db0f.png)
+![Порушення цілісності даних шляхом зміни зарплати через SQL-ін'єкцію](img09.png)
 
 ---
 
@@ -197,7 +197,7 @@ SELECT * From user_data WHERE Login_Count = 1 and userid = 1 OR 1=1
 
 **Результат виконання:** Таблицю `access_log` успішно видалено, порушено доступність даних журналу.
 
-![Порушення доступності даних шляхом видалення таблиці access_log](image_17decd.png)
+![Порушення доступності даних шляхом видалення таблиці access_log](img_10.png)
 
 ---
 
